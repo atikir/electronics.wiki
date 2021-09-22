@@ -5,6 +5,8 @@
 
 ![](https://ae01.alicdn.com/kf/HTB1l0mNGY5YBuNjSspoq6zeNFXaU.jpg)
 
+![](https://cdn.sparkfun.com//assets/parts/4/3/3/7/10063-01.jpg)
+
 https://www.sparkfun.com/products/10063
 
 http://www.sparkfun.com/datasheets/Components/Buttons/SF303GJ26-3.pdf
