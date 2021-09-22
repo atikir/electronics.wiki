@@ -1,4 +1,4 @@
 
-[[10*10*9 SMD 5 five way switch]]
+[[10x10x9 SMD 5 five way switch]]
 
 
