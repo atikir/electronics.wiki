@@ -16,7 +16,7 @@ pin pitch: 0.7mm
 
 
 
-![](https://ae01.alicdn.com/kf/HTB1ary3XOfrK1RjSspbq6A4pFXaW.jpg)
+![%30](https://ae01.alicdn.com/kf/HTB1ary3XOfrK1RjSspbq6A4pFXaW.jpg)
 
 
 
