@@ -12,5 +12,7 @@
 * https://pinout.xyz/
 
 ***
+* https://gpiozero.readthedocs.io/en/stable/index.html
+
 
 
