@@ -34,6 +34,9 @@ https://www.waveshare.com/w/upload/a/a2/1.8inch_LCD_Module_User_Manual_EN.pdf
 * 9-SCL  -> SCL   (pi-23) 
 * Led K - A -> 3.3 V w/60-100Ohm
 
+——-
+
+https://github.com/adafruit/Adafruit-ST7735-Library
 
 
 
