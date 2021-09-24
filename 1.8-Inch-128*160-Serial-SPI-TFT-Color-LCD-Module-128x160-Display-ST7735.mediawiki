@@ -39,6 +39,9 @@ https://www.waveshare.com/w/upload/a/a2/1.8inch_LCD_Module_User_Manual_EN.pdf
 https://github.com/adafruit/Adafruit-ST7735-Library
 
 
+https://www.waveshare.com/wiki/1.44inch_LCD_HAT?spm=a2g0o.detail.1000023.1.2c3d6f395BRq01&file=1.44inch_LCD_HAT
+
+
 
 
 
