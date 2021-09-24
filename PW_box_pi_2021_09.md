@@ -14,11 +14,13 @@
 
 
 -- 5 way switch pins
-* 22 : 
-* 36 : 
-* 29 : 
-* 31 : 
-* 37 :
+* Pin 22 : (25) Up
+* Pin 36 : (16) Down
+* Pin 29 : (5)  Right
+* Pin 31 : (6)  Center
+* Pin 37 : (26) Left
+
+
 
 
 
