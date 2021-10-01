@@ -16,7 +16,8 @@
 
 
 ***
-Raspberry RTC\\
+Raspberry RTC \\
+
 http://www.intellamech.com/RaspberryPi-projects/rpi_RTCds3231
 
 
