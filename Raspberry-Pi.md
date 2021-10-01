@@ -16,9 +16,11 @@
 
 
 ***
-Raspberry RTC \\
+Raspberry RTC 
 
 http://www.intellamech.com/RaspberryPi-projects/rpi_RTCds3231
+
+https://thepihut.com/blogs/raspberry-pi-tutorials/17209332-adding-a-real-time-clock-to-your-raspberry-pi
 
 
 
