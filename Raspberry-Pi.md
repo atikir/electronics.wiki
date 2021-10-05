@@ -25,4 +25,22 @@ https://thepihut.com/blogs/raspberry-pi-tutorials/17209332-adding-a-real-time-cl
 https://www.digikey.com/en/maker/projects/adding-a-real-time-clock-to-raspberry-pi/1d500968ed044a6792497a63d0d7c018
 
 
+----
+
+Edit Memory Swap
+
+<code>
+dphys-swapfile swapoff
+
+# modify CONF_SWAPSIZE 100 -> 1024 
+nano /etc/dphys-swapfile
+
+dphys-swapfile setup
+dphys-swapfile swapon
+</code>
+
+----
+
+
+
 
