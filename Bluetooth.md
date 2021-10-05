@@ -3,10 +3,18 @@ https://infocenter.nordicsemi.com/index.jsp
 
 https://www.bluetooth.com/
 
+https://www.bluetooth.com/specifications/assigned-numbers/
+
 
 https://microchipdeveloper.com/wireless:start
 
 
 https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles
+
+https://dbus.freedesktop.org/doc/dbus-python/tutorial.html
+
+https://pybluez.readthedocs.io/en/latest/index.html
+
+https://github.com/pybluez/pybluez
 
 
