@@ -19,5 +19,5 @@ https://github.com/pybluez/pybluez
 
 https://github.com/quangthanh010290/keyboard_mouse_emulate_on_raspberry
 
-
+https://www.kynetics.com/docs/2018/pairing_agents_bluez/
 
