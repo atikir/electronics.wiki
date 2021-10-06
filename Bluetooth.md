@@ -17,4 +17,7 @@ https://pybluez.readthedocs.io/en/latest/index.html
 
 https://github.com/pybluez/pybluez
 
+https://github.com/quangthanh010290/keyboard_mouse_emulate_on_raspberry
+
+
 
