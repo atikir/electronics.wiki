@@ -21,3 +21,5 @@ https://github.com/quangthanh010290/keyboard_mouse_emulate_on_raspberry
 
 https://www.kynetics.com/docs/2018/pairing_agents_bluez/
 
+https://git.kernel.org/pub/scm/bluetooth/bluez.git/tree/test
+
