@@ -18,11 +18,11 @@
 ***
 Raspberry RTC 
 
+https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi/set-rtc-time
+
 http://www.intellamech.com/RaspberryPi-projects/rpi_RTCds3231
 
 https://thepihut.com/blogs/raspberry-pi-tutorials/17209332-adding-a-real-time-clock-to-your-raspberry-pi
-
-https://www.digikey.com/en/maker/projects/adding-a-real-time-clock-to-raspberry-pi/1d500968ed044a6792497a63d0d7c018
 
 
 ----
