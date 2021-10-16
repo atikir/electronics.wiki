@@ -20,6 +20,8 @@ Raspberry RTC
 
 https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi/set-rtc-time
 
+https://datasheets.maximintegrated.com/en/ds/DS3231.pdf
+
 http://www.intellamech.com/RaspberryPi-projects/rpi_RTCds3231
 
 https://thepihut.com/blogs/raspberry-pi-tutorials/17209332-adding-a-real-time-clock-to-your-raspberry-pi
